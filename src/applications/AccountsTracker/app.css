@@ -1,0 +1,115 @@
+.dropdown-divider {
+    margin: 0 !important;
+}
+
+.start-timer-modal {
+    width: 400px!important;
+    max-width: 90%!important;
+    min-width: 300px!important;
+    height: 50px!important;
+    max-height: 50px!important;
+}
+
+#milestones {
+    padding: 5px 0 0 0;
+    margin: 0;
+}
+
+#milestones > li {
+    list-style-type: none;
+    padding: 0;
+    margin: 2px 0;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    display: flex;
+    font-size: 0.75em;
+    color: black;
+    height: 40px;
+    max-height: 40px;
+}
+
+#milestones > li > p {
+    overflow-y: auto;
+    margin-right: 5px;
+    margin-top: 13px;
+}
+
+#milestones > li.locked {
+    color: #5e5e5e;
+}
+
+#milestones > li.danger.locked {
+    color: #8f7b7b!important;
+}
+
+#milestones > li > strong {
+    padding: 12px 5px 0 0;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
+    display: block;
+    width: 60px;
+    height: 100%;
+    font-size: 1.4em;
+    text-align: right;
+    color: #fff;
+    font-weight: bold;
+    background: linear-gradient(135deg, #6dd5ed 0%, #2193b0 100%);
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}  
+
+.milestone-title {
+    position: absolute;
+    background-color: #2193b0;
+    color: white;
+    left: 58px;
+    margin-left: 10px;
+    margin-top: 0;
+    font-size: 0.85em;
+    padding: 2px;
+    width: calc(100% - 83px);
+    border-top-right-radius: 8px;
+    box-shadow: none;
+}
+
+#milestones > li.locked > .milestone-title {
+    background-color: #6a8186;
+    color: #dbdbdb;
+}
+
+#milestones > li.danger > .milestone-title {
+    background-color: #cf8248;
+    color: white;
+}
+
+#milestones > li.danger.locked > .milestone-title {
+    background-color: #c4a58d;
+    color: #dbdbdb;
+}
+
+#milestones > li.locked > strong {
+    color: #dbdbdb;
+    background: linear-gradient(135deg, #b5b9b9 0%, #6a8186 100%);
+} 
+
+#milestones > li.danger > strong {
+    background: linear-gradient(135deg, #eb8b73 0%, #cf8248 100%);
+    color: white!important;
+}
+
+#milestones > li.danger.locked > strong {
+    background: linear-gradient(135deg, #e2c2ba 0%, #c4a58d 100%);
+    color: #dbdbdb!important;
+}
+
+.panel {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    color: black;
+}

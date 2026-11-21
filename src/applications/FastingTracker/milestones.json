@@ -1,0 +1,88 @@
+[
+  {
+    "hours": 0,
+    "title": "Start",
+    "description": "You have started your fast. Your body is still digesting your last meal."
+  },
+  {
+    "hours": 4,
+    "title": "Blood Sugar Stabilizes",
+    "description": "Insulin levels begin to drop. The body starts shifting toward using stored energy."
+  },
+  {
+    "hours": 8,
+    "title": "Early Fasting",
+    "description": "Blood sugar stabilizes, body transitions to early fasting"
+  },
+  {
+    "hours": 12,
+    "title": "Digestive Rest",
+    "description": "Food from your last meal is fully digested. The body can now focus on repair."
+  },
+  {
+    "hours": 16,
+    "title": "Fat Burning",
+    "description": "You enter the fat-burning state. Human Growth Hormone (HGH) increases."
+  },
+  {
+    "hours": 18,
+    "title": "Mild ketosis",
+    "description": "Ketone production begins, entering mild ketosis"
+  },
+  {
+    "hours": 20,
+    "title": "Autophagy Begins",
+    "description": "Cells begin to recycle damaged components for energy."
+  },
+  {
+    "hours": 24,
+    "title": "Deep Repair Mode",
+    "description": "Autophagy increases. Inflammation may start to decrease."
+  },
+  {
+    "hours": 36,
+    "title": "Ketosis",
+    "description": "Your body is now primarily burning fat and ketones for fuel."
+  },
+  {
+    "hours": 48,
+    "title": "Immune Reset",
+    "description": "Stem cell regeneration is triggered. The immune system refreshes."
+  },
+  {
+    "hours": 60,
+    "title": "Extended fast",
+    "description": "Extended fast: protein sparing, warning for new fasters",
+    "warning": true
+  },
+  {
+    "hours": 72,
+    "title": "Maximum Autophagy",
+    "description": "Significant cell cleanup and regeneration are happening.",
+    "warning": true
+  },
+  {
+    "hours": 96,
+    "title": "Extended Fast Warning",
+    "description": "Extended fasting beyond 96 hours should only be done under medical supervision.",
+    "warning": true
+  },
+  {
+    "hours": 120,
+    "title": "Deep Regeneration",
+    "description": "Further stem cell activation and immune system reset continue.",
+    "warning": true
+  },
+  {
+    "hours": 144,
+    "title": "Extreme fast",
+    "description": "Extreme fast, medical supervision recommended",
+    "warning": true
+  },
+  {
+    "hours": 168,
+    "title": "One Week Fast",
+    "description": "Very extended fasting. Medical supervision strongly recommended.",
+    "warning": true
+  }
+]

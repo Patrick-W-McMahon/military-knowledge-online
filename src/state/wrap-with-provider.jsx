@@ -7,6 +7,8 @@ import workspaceLinks from './reducers/webLinksReducer';
 import system from './reducers/mainLayoutReducer';
 import appClock from './reducers/appClockReducer';
 import appBarracksManagement from './reducers/appBarracksManagementReducer';
+import appFasting from './reducers/appFastingReducer';
+import appAccounts from './reducers/appAccountsReducer';
 
 
 const myReducer = combineReducers({
@@ -15,7 +17,9 @@ const myReducer = combineReducers({
   workspaceLinks,
   system,
   appClock,
-  appBarracksManagement
+  appBarracksManagement,
+  appFasting,
+  appAccounts
 });
 
  const wrapWithProps = ({ element }) => {

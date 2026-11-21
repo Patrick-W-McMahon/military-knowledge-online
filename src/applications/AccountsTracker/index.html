@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1><img src="/logo.png" alt="Account Tracker Logo">Account Tracker</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="current">Current Account</button>
+      <button class="tab-btn" data-tab="history">History</button>
+    </div>
+
+    <!-- Current Account Tab -->
+    <div id="tab-current" class="tab-content">
+      <div class="controls">
+        <label>Account Started: <span id="fasted-duration">0d 0h 0m 0s</span></label><br>
+        <label for="start-time">Start Time:</label>
+        <input type="datetime-local" id="start-time">
+        <button id="start-btn">Start Account</button>
+        <button id="quick-start-btn">Quick Start</button>
+        <button id="end-btn" disabled>End Account</button>
+      </div>
+
+      <!-- Progress bar & milestones -->
+      <div id="progress-container" class="hidden">
+        <h4>Total Account Progress</h4>
+        <div class="progress-bar">
+          <div class="progress" id="progressTotal"></div>
+        </div>
+        <h4>Next Milestones Progress</h4>
+        <div class="progress-bar">
+          <div class="progress" id="progressNext"></div>
+        </div>
+        <ul id="milestones"></ul>
+      </div>
+    </div>
+
+    <!-- History Tab -->
+    <div id="tab-history" class="tab-content hidden">
+      <h2>Fasting History</h2>
+      <button id="clear-history-btn">Clear All History</button>
+      <ul id="history-list"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
